@@ -12,9 +12,9 @@ Computer Programming student at Dokuz Eylül University (2nd year).
 
 ### Tech Stack
 
-[![Tech Stack](https://skillicons.dev/icons?i=go,postgres,docker,react,nextjs,ts,tailwind,git)](https://skillicons.dev)
+[![Tech Stack](https://skillicons.dev/icons?i=go,postgres,docker,react,nextjs,ts,tailwind,git,python,flask)](https://skillicons.dev)
 
-**Backend:** Go · chi · sqlc · PostgreSQL · REST APIs  
+**Backend:** Go · chi · sqlc · PostgreSQL · REST APIs · Python · flask
 **Frontend:** React · Next.js · TypeScript · Tailwind CSS  
 **Tools:** Docker · Git · Vercel
 
